@@ -1,0 +1,140 @@
+body {
+
+background:#000;
+font-family:Arial, Helvetica, sans-serif;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+margin:0;
+color:white;
+
+}
+
+.container {
+
+background:#111;
+padding:30px;
+border-radius:12px;
+width:350px;
+box-shadow:0 0 15px #d4af37;
+
+}
+
+h1 {
+
+text-align:center;
+color:#d4af37;
+
+}
+
+.balance {
+
+text-align:center;
+margin-bottom:20px;
+
+}
+
+.summary {
+
+display:flex;
+justify-content:space-between;
+margin-bottom:20px;
+
+}
+
+.income {
+
+background:#1f1f1f;
+padding:10px;
+border-radius:8px;
+border:1px solid #d4af37;
+
+}
+
+.expense {
+
+background:#1f1f1f;
+padding:10px;
+border-radius:8px;
+border:1px solid #d4af37;
+
+}
+
+#money-plus {
+
+color:lightgreen;
+
+}
+
+#money-minus {
+
+color:red;
+
+}
+
+ul {
+
+list-style:none;
+padding:0;
+
+}
+
+li {
+
+background:#000;
+border:1px solid #d4af37;
+padding:10px;
+margin-top:10px;
+border-radius:5px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+}
+
+.delete-btn {
+
+background:red;
+border:none;
+color:white;
+padding:5px 8px;
+border-radius:4px;
+cursor:pointer;
+
+}
+
+.form-control {
+
+margin-bottom:10px;
+
+}
+
+input {
+
+width:100%;
+padding:8px;
+border:1px solid #d4af37;
+border-radius:5px;
+background:black;
+color:white;
+
+}
+
+.btn {
+
+width:100%;
+padding:10px;
+background:#d4af37;
+border:none;
+border-radius:5px;
+font-weight:bold;
+cursor:pointer;
+
+}
+
+.btn:hover{
+
+background:#b8962e;
+
+}
